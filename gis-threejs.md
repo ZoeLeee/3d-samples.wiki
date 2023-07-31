@@ -592,6 +592,10 @@ void main( ) {
 }
 
 ```
+
+
+
+```
 #version 300 es
 #define varying in
 out highp vec4 pc_fragColor;
@@ -1981,7 +1985,5 @@ void main(	) {
         gl_FragColor.rgb = mix( gl_FragColor.rgb, fogColor, fogFactor );
     #endif
 }
-
-```
 
 ```
